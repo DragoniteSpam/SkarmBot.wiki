@@ -1,4 +1,4 @@
-Welcome to the SkarmBot wiki!
+Skarm resides in the magical [Kingdom of Zeal](https://discord.me/KingdomofZeal), you should check it out. 
 
 # General Commands
 All general commands are hard coded with the prefix "e!"
