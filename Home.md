@@ -1,27 +1,13 @@
-Skarm resides in the magical [Kingdom of Zeal](https://discord.me/KingdomofZeal), you should check it out. 
+# Skarm
 
-# General Commands
-All general commands are hard coded with the prefix "e!"
-<optional parameter>
-###  bot
-* gives general bot statistics
-###  help
-### size, sgen, and sact
-*  gives you the list of the desired response log
-### skarm
-###  stats
-* gives you some oldschool username and discrim style stats of the zealians
-###  ping
-* pong
-### hug
-### sandwich
-### pinned <channel>
-### game
-* doesnt work
-### says-add
-* zeal mod team only
-### test
-### live
-* tells you if [the king of zeal](https://twitch.tv/kingofzeal) is live
-### censor
-* check at your own peril
+████ █████ ██ ██████ ████ █ ██████ ██████ ██████ ███████ █████ ████ ███ █ ███████ ████ ████
+Error: [DATA EXPUNGED]
+
+
+***
+
+Incident Log: 2020/██/██
+
+Due to a recent incident in which our favorite large robotic bird attempted to eat several thousand packages of _It's a Feature_™ spaghetti when the Chefs didn't give him the normal rations of vitamin-rich memory chips, Skarmory has suffered amnesia and forgotten much of what he used to chirp about in servers from here to High Hrothgar.  Security has been tightened and all known spaghetti has been buried or compartmentalized to avoid any future potential disasters. Skarmory is now being automatically provided fresh memory chips every half hour to further mitigate any potential for calamity.
+
+For further updates on the health and well-being of the beloved Skarm, please consult a chef. 
